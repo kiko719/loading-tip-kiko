@@ -8,9 +8,9 @@ Entry for the make.fun bounty [Funniest Loading Screen Tip for Real Life Wins](h
 
 The cheap trash bag always splits at the worst moment, so the tip sells sturdy bags as character insurance:
 
-> Tip: Skip the thin trash bags; nothing builds character like carrying soup through your own hallway.
+> Tip: Skip the thin trash bags; nothing builds character like carrying leaking soup through your own hallway.
 
-That tip is 100 characters and 16 words.
+That tip is 108 characters and 17 words.
 
 ## Run it
 
