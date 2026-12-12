@@ -9,7 +9,7 @@ import os
 
 TIP = (
     "Tip: Skip the thin trash bags; nothing builds character like "
-    "carrying soup through your own hallway."
+    "carrying leaking soup through your own hallway."
 )
 MAX_CHARS = 160
 MAX_WORDS = 25
